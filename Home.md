@@ -1,3 +1,3 @@
 Welcome to the gasPricesNearMe wiki!
 
-See the wireframes.
+See the [wireframes](Wireframes).
